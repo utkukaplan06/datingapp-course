@@ -1,0 +1,80 @@
+<nav class="top-navbar">
+  <div class="nav-left">
+    <a routerLink="/" class="brand">
+      👥 DATING APP
+    </a>
+
+    <a
+      routerLink="/members"
+      routerLinkActive="active"
+      class="nav-link"
+    >
+      MATCHES
+    </a>
+
+    <a
+      routerLink="/lists"
+      routerLinkActive="active"
+      class="nav-link"
+    >
+      LISTS
+    </a>
+
+    <a
+      routerLink="/messages"
+      routerLinkActive="active"
+      class="nav-link"
+    >
+      MESSAGES
+    </a>
+  </div>
+
+  <div class="nav-right">
+    <ng-container *ngIf="accountService.currentUser(); else loginForm">
+      <span class="user-dot"></span>
+
+      <span class="welcome-text">
+        Welcome, {{ getCurrentUsername() }}
+      </span>
+
+      <button type="button" class="logout-btn" (click)="logout()">
+        Logout
+      </button>
+    </ng-container>
+
+    <ng-template #loginForm>
+      <form
+        #loginFormRef="ngForm"
+        class="login-form"
+        autocomplete="off"
+        (ngSubmit)="login(loginFormRef)"
+      >
+        <input
+          name="username"
+          [(ngModel)]="model.username"
+          class="login-input"
+          type="text"
+          placeholder="Username"
+          required
+        />
+
+        <input
+          name="password"
+          [(ngModel)]="model.password"
+          class="login-input"
+          type="password"
+          placeholder="Password"
+          required
+        />
+
+        <button
+          class="login-btn"
+          type="submit"
+          [disabled]="!loginFormRef.valid"
+        >
+          Login
+        </button>
+      </form>
+    </ng-template>
+  </div>
+</nav>

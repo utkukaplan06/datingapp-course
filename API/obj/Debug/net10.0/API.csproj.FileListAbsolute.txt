@@ -42,6 +42,7 @@
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/AutoMapper.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/AutoMapper.Extensions.Microsoft.DependencyInjection.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Humanizer.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.AspNetCore.OpenApi.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.Build.Framework.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
@@ -55,6 +56,12 @@
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.IdentityModel.Abstractions.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.IdentityModel.Logging.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.IdentityModel.Tokens.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.OpenApi.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Microsoft.VisualStudio.SolutionPersistence.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/Mono.TextTemplating.dll
@@ -70,6 +77,7 @@
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/System.Composition.Hosting.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/System.Composition.Runtime.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/System.IdentityModel.Tokens.Jwt.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
 /Users/zehrayavuz/Desktop/Projects/DatingApp/API/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll

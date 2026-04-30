@@ -1,0 +1,18 @@
+:host {
+  display: block;
+  min-height: calc(100vh - 58px);
+  background: #f4f6fb;
+  padding: 40px;
+  color: #222;
+}
+
+h1 {
+  color: #222;
+  font-size: 38px;
+  font-weight: 800;
+}
+
+p {
+  color: #666;
+  font-size: 16px;
+}

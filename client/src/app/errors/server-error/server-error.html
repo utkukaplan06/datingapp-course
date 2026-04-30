@@ -1,0 +1,27 @@
+<div class="server-error-container">
+  <h1>Internal Server Error</h1>
+
+  <ng-container *ngIf="error; else noError">
+    <h3 class="text-danger">
+      Error: {{ error.message }}
+    </h3>
+
+    <p class="lead">
+      This error comes from the server. You can check the browser console or the terminal for more details.
+    </p>
+
+    <hr />
+
+    <h4>Stack Trace</h4>
+
+    <code class="stack-trace">
+      {{ error.details }}
+    </code>
+  </ng-container>
+
+  <ng-template #noError>
+    <p class="lead">
+      Server error details are not available.
+    </p>
+  </ng-template>
+</div>

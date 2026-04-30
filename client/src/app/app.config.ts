@@ -1,22 +1,29 @@
-import { ApplicationConfig } from '@angular/core';
-import { provideRouter } from '@angular/router';
+import {
+  ApplicationConfig,
+  provideBrowserGlobalErrorListeners,
+  provideZoneChangeDetection,
+  importProvidersFrom
+} from '@angular/core';
 
-import { provideHttpClient, withFetch } from '@angular/common/http';
-import { provideClientHydration } from '@angular/platform-browser';
-import { provideServerRendering } from '@angular/platform-server';
+import { provideRouter } from '@angular/router';
+import { provideHttpClient, withInterceptors } from '@angular/common/http';
+import { provideAnimationsAsync } from '@angular/platform-browser/animations/async';
+import { BsDatepickerModule } from 'ngx-bootstrap/datepicker';
+import { provideToastr } from 'ngx-toastr';
 
 import { routes } from './app.routes';
-
+import { errorInterceptor } from './_interceptors/error-interceptor';
 
 export const appConfig: ApplicationConfig = {
   providers: [
+    provideBrowserGlobalErrorListeners(),
+    provideZoneChangeDetection({ eventCoalescing: true }),
     provideRouter(routes),
-
-    // HTTP
-    provideHttpClient(withFetch()),
-
-    // SSR / Hydration
-    provideClientHydration(),
-    provideServerRendering(),
-  ],
+    provideHttpClient(withInterceptors([errorInterceptor])),
+    provideAnimationsAsync(),
+    provideToastr({
+      positionClass: 'toast-bottom-right'
+    }),
+    importProvidersFrom(BsDatepickerModule.forRoot())
+  ]
 };

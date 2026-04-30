@@ -1,0 +1,28 @@
+<div class="home-page">
+  @if (!registerMode) {
+    <section class="hero-section">
+      <div class="hero-icon">
+        <div class="main-person"></div>
+        <div class="side-person"></div>
+      </div>
+
+      <h1>Find your match</h1>
+
+      <p>Come on in... all you need to do is sign up</p>
+
+      <div class="hero-actions">
+        <button class="register-btn" type="button" (click)="registerToggle()">
+          Register
+        </button>
+
+        <button class="learn-btn" type="button">
+          Learn more
+        </button>
+      </div>
+    </section>
+  } @else {
+    <section class="register-wrapper">
+      <app-register (cancelRegister)="cancelRegisterMode($event)"></app-register>
+    </section>
+  }
+</div>

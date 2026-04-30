@@ -1,4 +1,5 @@
 export interface User {
-  id: number;
-  userName: string;
+  username?: string;
+  userName?: string;
+  token?: string;
 }

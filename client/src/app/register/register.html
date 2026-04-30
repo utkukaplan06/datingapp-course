@@ -1,0 +1,60 @@
+<form
+  #registerForm="ngForm"
+  (ngSubmit)="register()"
+  autocomplete="off"
+>
+  <h2 class="text-center text-primary">Sign up</h2>
+  <hr>
+
+  <app-text-input
+    label="Username"
+    name="userName"
+    [(ngModel)]="model.userName"
+    required
+  ></app-text-input>
+
+  <app-text-input
+    label="Password"
+    name="password"
+    type="password"
+    [(ngModel)]="model.password"
+    required
+    minlength="4"
+  ></app-text-input>
+
+  <app-date-picker
+    label="Date of Birth"
+    name="dateOfBirth"
+    [(ngModel)]="model.dateOfBirth"
+    [maxDate]="maxDate"
+    required
+  ></app-date-picker>
+
+  @if (validationErrors) {
+    <div class="alert alert-danger text-start">
+      <ul class="mb-0">
+        @for (error of validationErrors; track $index) {
+          <li>{{ error }}</li>
+        }
+      </ul>
+    </div>
+  }
+
+  <div class="form-group text-center">
+    <button
+      class="btn btn-success me-2"
+      type="submit"
+      [disabled]="!registerForm.valid"
+    >
+      Register
+    </button>
+
+    <button
+      class="btn btn-default"
+      type="button"
+      (click)="cancel()"
+    >
+      Cancel
+    </button>
+  </div>
+</form>
