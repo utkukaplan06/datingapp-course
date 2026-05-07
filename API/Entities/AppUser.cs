@@ -4,4 +4,13 @@ public class AppUser
 {
     public int Id { get; set; }
     public required string UserName { get; set; }
+<<<<<<< Updated upstream
+=======
+
+    public byte[] PasswordHash { get; set; } = [];
+
+    public byte[] PasswordSalt { get; set; } = [];
+
+    
+>>>>>>> Stashed changes
 }
