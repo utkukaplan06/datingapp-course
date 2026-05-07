@@ -2984,24 +2984,31 @@
     ]
   },
   "packageFolders": {
-    "/Users/zehrayavuz/.nuget/packages/": {}
+    "C:\\Users\\Kaplan\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/zehrayavuz/Desktop/Projects/DatingApp/API/API.csproj",
+      "projectUniqueName": "C:\\Users\\Kaplan\\Desktop\\Github\\datingapp-course\\API\\API.csproj",
       "projectName": "API",
-      "projectPath": "/Users/zehrayavuz/Desktop/Projects/DatingApp/API/API.csproj",
-      "packagesPath": "/Users/zehrayavuz/.nuget/packages/",
-      "outputPath": "/Users/zehrayavuz/Desktop/Projects/DatingApp/API/obj/",
+      "projectPath": "C:\\Users\\Kaplan\\Desktop\\Github\\datingapp-course\\API\\API.csproj",
+      "packagesPath": "C:\\Users\\Kaplan\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Kaplan\\Desktop\\Github\\datingapp-course\\API\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "/Users/zehrayavuz/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\Kaplan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -3072,7 +3079,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.103/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

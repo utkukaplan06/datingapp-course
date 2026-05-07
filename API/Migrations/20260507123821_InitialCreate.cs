@@ -3,14 +3,16 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 
 #nullable disable
 
-namespace API.Migrations.AppDb
+namespace API.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreateAuth : Migration
+    public partial class InitialCreate : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
+            migrationBuilder.Sql("DROP TABLE IF EXISTS \"Users\" CASCADE;");
+            
             migrationBuilder.CreateTable(
                 name: "Users",
                 columns: table => new

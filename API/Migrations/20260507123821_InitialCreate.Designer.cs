@@ -8,11 +8,11 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 
 #nullable disable
 
-namespace API.Migrations.AppDb
+namespace API.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20260421085025_InitialCreateAuth")]
-    partial class InitialCreateAuth
+    [Migration("20260507123821_InitialCreate")]
+    partial class InitialCreate
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
